@@ -1,0 +1,62 @@
+{
+  "title": "Semi - Objectif 1 h 58",
+  "description": "Course en extérieur. 5,00 km à 5:39/km, puis 16,10 km à 5:34–5:35/km. Sans échauffement ni retour au calme.",
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/outdoor.png",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "0",
+          "intervalUnitValue": "5000",
+          "alertRule": "1",
+          "alertRuleDetail": "338-340",
+          "lengthUnit": 0,
+          "intervalGuide": null,
+          "intervalGuideI18nKey": null,
+          "intervalTypeI18nKey": "gapType_training",
+          "intervalUnitI18nKey": "gap_Km",
+          "alertRuleI18nKey": "trainRemind_pace,,gap_Km",
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "0",
+          "intervalUnitValue": "16100",
+          "alertRule": "1",
+          "alertRuleDetail": "334-335",
+          "lengthUnit": 0,
+          "intervalGuide": null,
+          "intervalGuideI18nKey": null,
+          "intervalTypeI18nKey": "gapType_training",
+          "intervalUnitI18nKey": "gap_Km",
+          "alertRuleI18nKey": "trainRemind_pace,,gap_Km",
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      }
+    ]
+  },
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1796877750155,
+  "updatedAt": 1796877750155,
+  "status": "AVAILABLE",
+  "trainingTypeId": 1,
+  "trainingTypeName": "户外跑",
+  "isOfficial": null,
+  "officialId": null,
+  "estimatedDistance": null,
+  "estimatedTime": null,
+  "titleI18nKey": null,
+  "descriptionI18nKey": null,
+  "target": null,
+  "targetI18nKey": null,
+  "difficulty": null,
+  "difficultyI18nKey": null
+}
