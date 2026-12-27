@@ -1,0 +1,45 @@
+{
+  "title": "2026-12-27 - Reprise tres douce 30 min",
+  "description": "30 min de course facile, allure indicative 6:20-7:15/km. Ralentir si necessaire.",
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/outdoor.png",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "1800",
+          "alertRule": "1",
+          "alertRuleDetail": "380-435",
+          "lengthUnit": 0,
+          "intervalGuide": null,
+          "intervalGuideI18nKey": null,
+          "intervalTypeI18nKey": "gapType_training",
+          "intervalUnitI18nKey": null,
+          "alertRuleI18nKey": "trainRemind_pace,,gap_Km",
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      }
+    ]
+  },
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1798336427070,
+  "updatedAt": 1798336427070,
+  "status": "AVAILABLE",
+  "trainingTypeId": 1,
+  "trainingTypeName": "户外跑",
+  "isOfficial": null,
+  "officialId": null,
+  "estimatedDistance": null,
+  "estimatedTime": null,
+  "titleI18nKey": null,
+  "descriptionI18nKey": null,
+  "target": null,
+  "targetI18nKey": null,
+  "difficulty": null,
+  "difficultyI18nKey": null
+}
