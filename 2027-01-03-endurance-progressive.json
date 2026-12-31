@@ -1,0 +1,113 @@
+{
+  "title": "2027-01-03 - Endurance progressive 45 min",
+  "description": "10 min echauffement libre + 10 min 6:10-6:20/km + 10 min 5:55-6:05/km + 10 min 5:40-5:50/km si confortable + 5 min retour au calme. Blocs enchaines, ralentir si necessaire. Valable aussi le 4 janvier.",
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/outdoor.png",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "0",
+          "intervalUnit": "1",
+          "intervalUnitValue": "600",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalGuide": null,
+          "intervalGuideI18nKey": null,
+          "intervalTypeI18nKey": "gapType_warmup",
+          "intervalUnitI18nKey": null,
+          "alertRuleI18nKey": null,
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "600",
+          "alertRule": "1",
+          "alertRuleDetail": "370-380",
+          "lengthUnit": 0,
+          "intervalGuide": null,
+          "intervalGuideI18nKey": null,
+          "intervalTypeI18nKey": "gapType_training",
+          "intervalUnitI18nKey": null,
+          "alertRuleI18nKey": "trainRemind_pace,,gap_Km",
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "600",
+          "alertRule": "1",
+          "alertRuleDetail": "355-365",
+          "lengthUnit": 0,
+          "intervalGuide": null,
+          "intervalGuideI18nKey": null,
+          "intervalTypeI18nKey": "gapType_training",
+          "intervalUnitI18nKey": null,
+          "alertRuleI18nKey": "trainRemind_pace,,gap_Km",
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "600",
+          "alertRule": "1",
+          "alertRuleDetail": "340-350",
+          "lengthUnit": 0,
+          "intervalGuide": null,
+          "intervalGuideI18nKey": null,
+          "intervalTypeI18nKey": "gapType_training",
+          "intervalUnitI18nKey": null,
+          "alertRuleI18nKey": "trainRemind_pace,,gap_Km",
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "4",
+          "intervalUnit": "1",
+          "intervalUnitValue": "300",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalGuide": null,
+          "intervalGuideI18nKey": null,
+          "intervalTypeI18nKey": "gapType_cooldown",
+          "intervalUnitI18nKey": null,
+          "alertRuleI18nKey": null,
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      }
+    ]
+  },
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1798689600000,
+  "updatedAt": 1798689600000,
+  "status": "AVAILABLE",
+  "trainingTypeId": 1,
+  "trainingTypeName": "户外跑",
+  "isOfficial": null,
+  "officialId": null,
+  "estimatedDistance": null,
+  "estimatedTime": null,
+  "titleI18nKey": null,
+  "descriptionI18nKey": null,
+  "target": null,
+  "targetI18nKey": null,
+  "difficulty": null,
+  "difficultyI18nKey": null
+}
